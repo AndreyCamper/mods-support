@@ -16,7 +16,7 @@ body:
     validations:
       required: true
 
-    - type: input
+  - type: input
     id: logs
     attributes:
       label: Logs / Crash Report
