@@ -1,0 +1,72 @@
+name: Bug Report
+description: Report a crash, bug, or mod incompatibility
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Mod
+      description: Which mod is this issue about?
+      options:
+        - Distant Mob Activation
+        - Other (mention in description)
+    validations:
+      required: true
+
+  - type: input
+    id: mod_version
+    attributes:
+      label: Mod Version
+      placeholder: "e.g. 1.0.2"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: loader
+    attributes:
+      label: Mod Loader & Environment
+      options:
+        - Fabric (Dedicated Server)
+        - Fabric (Singleplayer / Client)
+        - NeoForge (Dedicated Server)
+        - NeoForge (Singleplayer / Client)
+        - Forge (Dedicated Server)
+        - Forge (Singleplayer / Client)
+    validations:
+      required: true
+
+  - type: input
+    id: mc_version
+    attributes:
+      label: Minecraft Version
+      placeholder: "e.g. 1.20.1 / 1.21.1"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and how to reproduce it.
+    validations:
+      required: true
+
+  - type: input
+    id: logs
+    attributes:
+      label: Logs / Crash Report
+      description: Please upload your latest.log or crash report to https://mclo.gs/ and paste the link here.
+      placeholder: "https://mclo.gs/..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I am using the latest version of the mod.
+          required: true
+        - label: I searched existing issues to confirm this is not a duplicate.
+          required: true
