@@ -10,6 +10,8 @@ body:
       description: Which mod is this issue about?
       options:
         - Distant Mob Activation
+        - Wood Unified
+        - Cold Sweat FPS Fix
         - Other (mention in description)
     validations:
       required: true
