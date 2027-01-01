@@ -1,0 +1,54 @@
+name: License / Permission Request
+description: Request a custom permission or commercial exception
+title: "[Permission]: "
+labels: ["license"]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Note: GitHub Issues are public. If you prefer not to share server or business details publicly, please leave basic info and a contact method (Discord/email) so I can reach out privately.
+
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Mod
+      options:
+        - Distant Mob Activation
+        - All my mods
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Project Type
+      options:
+        - Minecraft Server
+        - Modpack
+        - Other (port, video, etc.)
+    validations:
+      required: true
+
+  - type: input
+    id: project_link
+    attributes:
+      label: Server / Modpack Name & Link
+      placeholder: "Server IP, website, or Modrinth link"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details & Monetization
+      description: Explain what exception you need and how your server/project is monetized.
+    validations:
+      required: true
+
+  - type: input
+    id: contact
+    attributes:
+      label: Your Contact (optional)
+      placeholder: "Discord (@tag) or email"
+    validations:
+      required: false
