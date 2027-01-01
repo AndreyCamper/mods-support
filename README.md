@@ -1,6 +1,6 @@
 # Mod Support & Issue Tracker
 
-This repository is the central issue tracker for my Minecraft mods (source code is closed and not hosted here).
+This repository is the central issue tracker for my Minecraft mods.
 
 ## How to use
 Click the **Issues** tab above and choose one of the templates:
