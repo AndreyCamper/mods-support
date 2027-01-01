@@ -9,6 +9,8 @@ body:
       label: Mod
       options:
         - Distant Mob Activation
+        - Wood Unified
+        - Cold Sweat FPS Fix
         - Other
     validations:
       required: true
