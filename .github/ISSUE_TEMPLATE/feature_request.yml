@@ -1,0 +1,22 @@
+name: Feature / Compatibility Request
+description: Suggest an improvement or compatibility with another mod
+title: "[Request]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Mod
+      options:
+        - Distant Mob Activation
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Describe your idea
+      description: Explain what you want added and why it would be useful.
+    validations:
+      required: true
